@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Race Fuel Planner — 21K Montréal 2026</title>
+    <meta name="description" content="Planifie ta nutrition section par section pour le 10km ou demi-marathon du 21K Nespresso de Montréal. Näak, Maurten ou XACT Nutrition." />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Race Fuel Planner — 21K Montréal 2026" />
+    <meta property="og:description" content="Plan nutrition personnalisé pour le 10km et demi-marathon du 21K Nespresso de Montréal. 18-19 avril 2026, Parc Jean-Drapeau." />
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="Race Fuel Planner — 21K Montréal 2026" />
+    <meta name="twitter:description" content="Plan nutrition personnalisé section par section. Näak · Maurten · XACT." />
+
+    <!-- Favicon -->
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚡</text></svg>" />
+
+    <style>
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      body { background: #0b110f; -webkit-font-smoothing: antialiased; }
+
+      /* Range slider styling */
+      input[type="range"] { -webkit-appearance: none; appearance: none; height: 6px; border-radius: 3px; background: rgba(255,255,255,0.08); outline: none; }
+      input[type="range"]::-webkit-slider-thumb { -webkit-appearance: none; width: 22px; height: 22px; border-radius: 50%; background: #3ddfa0; cursor: pointer; border: 2px solid #0b110f; box-shadow: 0 2px 8px rgba(61,223,160,0.3); }
+      input[type="range"]::-moz-range-thumb { width: 22px; height: 22px; border-radius: 50%; background: #3ddfa0; cursor: pointer; border: 2px solid #0b110f; box-shadow: 0 2px 8px rgba(61,223,160,0.3); }
+
+      /* Smooth scrolling */
+      html { scroll-behavior: smooth; }
+
+      /* Selection color */
+      ::selection { background: rgba(61,223,160,0.3); color: #e8f0ec; }
+    </style>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
